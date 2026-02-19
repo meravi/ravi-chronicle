@@ -1,0 +1,21 @@
+body {
+	font-family: "Avenir Next", "Segoe UI", Candara, Optima, sans-serif;
+	color: #1f2933;
+	line-height: 1.6;
+}
+
+a {
+	color: #b8572f;
+	text-decoration-thickness: 2px;
+	text-underline-offset: 0.18em;
+}
+
+.wp-block,
+.editor-post-title__block {
+	max-width: 760px;
+}
+
+.editor-post-title__input,
+.wp-block-heading {
+	font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+}
